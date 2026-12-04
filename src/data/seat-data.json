@@ -377,13 +377,20 @@
       "name": "ปิ่น",
       "mainSeat": "L10",
       "seats": [
-        "L10",
-        "L11"
+        "L10"
       ],
       "side": "groom"
     },
     {
       "name": "เจ",
+      "mainSeat": "L11",
+      "seats": [
+        "L11"
+      ],
+      "side": "groom"
+    },
+    {
+      "name": "ฮาร์ท",
       "mainSeat": "L12",
       "seats": [
         "L12"
@@ -391,7 +398,7 @@
       "side": "groom"
     },
     {
-      "name": "ฮาร์ท",
+      "name": "สำรอง",
       "mainSeat": "L13",
       "seats": [
         "L13"
