@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#fffefa">
+  <title>ผังที่นั่ง · Seat checker</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%233e5547'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='42' fill='%23fff'%3E♡%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div id="chooser" class="chooser" hidden>
+    <div class="chooser-card">
+      <div class="mark">♡</div>
+      <h1>ผังที่นั่งงานแต่ง</h1>
+      <p>เลือกหน้าที่ของคุณ (เปลี่ยนได้ภายหลัง)</p>
+      <button class="mode-btn" data-mode="register" type="button"><strong>โต๊ะลงทะเบียน</strong><span>ค้นหาแขก ดูที่นั่ง และติ๊กว่าแขกมาถึงแล้ว</span></button>
+      <button class="mode-btn" data-mode="usher" type="button"><strong>พาเข้างาน</strong><span>ค้นหาแขก และดูตำแหน่งที่นั่งเพื่อพาไปนั่ง</span></button>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="top-row">
+      <div class="title">♡ ผังที่นั่ง</div>
+      <span id="counter" class="counter" hidden></span>
+      <span id="mode-pill" class="mode-pill"></span>
+      <button id="change-mode" class="small-btn" type="button">เปลี่ยนโหมด</button>
+    </div>
+    <div class="search">
+      <input id="q" type="search" placeholder="พิมพ์ชื่อแขก หรือเลขที่นั่ง เช่น L12" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="ค้นหาชื่อแขก">
+      <button id="clear" class="clear" type="button" aria-label="ล้าง" hidden>×</button>
+    </div>
+    <div id="results" class="results" hidden></div>
+  </header>
+
+  <main id="map" class="map" aria-label="ผังที่นั่ง ใช้สองนิ้วเพื่อซูม">
+    <div id="room" class="room">
+      <div class="legend"><span><i class="lg-groom"></i>ฝั่งเจ้าบ่าว</span><span><i class="lg-bride"></i>ฝั่งเจ้าสาว</span><span><i class="lg-empty"></i>ว่าง</span><span><b class="lg-arrived">✓</b>มาแล้ว</span></div>
+      <div class="hall">เวที · MAIN HALL</div>
+      <div class="section-label">FRONT OF THE ROOM</div>
+      <div id="front" class="tables"></div>
+      <div class="aisle">— MAIN AISLE —</div>
+      <div id="rear" class="tables"></div>
+      <div class="buffet">✧ BUFFET LINE ✧</div>
+    </div>
+    <div class="zoom-controls">
+      <button id="zoom-in" type="button" aria-label="ซูมเข้า">+</button>
+      <button id="zoom-out" type="button" aria-label="ซูมออก">−</button>
+      <button id="zoom-fit" type="button" aria-label="ดูทั้งผัง">⤢</button>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
