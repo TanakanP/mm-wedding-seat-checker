@@ -368,13 +368,20 @@
       "name": "นล",
       "mainSeat": "L8",
       "seats": [
-        "L8",
-        "L9"
+        "L8"
       ],
       "side": "groom"
     },
     {
       "name": "ปิ่น",
+      "mainSeat": "L9",
+      "seats": [
+        "L9"
+      ],
+      "side": "groom"
+    },
+    {
+      "name": "โม",
       "mainSeat": "L10",
       "seats": [
         "L10"
@@ -438,7 +445,7 @@
       "side": "groom"
     },
     {
-      "name": "โม",
+      "name": "สำรอง",
       "mainSeat": "L18",
       "seats": [
         "L18"
