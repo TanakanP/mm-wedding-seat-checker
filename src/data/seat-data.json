@@ -445,17 +445,10 @@
       "side": "groom"
     },
     {
-      "name": "สำรอง",
-      "mainSeat": "L18",
-      "seats": [
-        "L18"
-      ],
-      "side": "groom"
-    },
-    {
       "name": "บอส",
       "mainSeat": "L19",
       "seats": [
+        "L18",
         "L19"
       ],
       "side": "groom"
